@@ -1,0 +1,20 @@
+{
+  "name": "js-functions-variant1",
+  "version": "1.0.0",
+  "description": "Utility functions for string processing",
+  "main": "src/functions.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "javascript",
+    "strings",
+    "utility-functions",
+    "jest"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
